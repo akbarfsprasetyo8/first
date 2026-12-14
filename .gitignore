@@ -1,0 +1,23 @@
+# Secrets & environment variables (NEVER upload to GitHub)
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & temporary files
+*.log
+*.tmp
+tmp/
+
+# Common dependency & build folders
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
