@@ -1,6 +1,10 @@
 # first
 
-Starter project created with **Antigravity** and connected to **GitHub** for safe version control.
+Starter project created with **Antigravity** and connected to **GitHub** for safe version control and Pull Request review.
+
+## Latihan Pertama
+
+Perubahan ini dibuat di branch `latihan/tambah-catatan` untuk melihat tampilan review merah/hijau di GitHub sebelum di-merge ke `main`.
 
 ## Included Starter Files
 
